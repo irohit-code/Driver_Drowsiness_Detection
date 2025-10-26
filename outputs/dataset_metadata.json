@@ -1,0 +1,10 @@
+{
+    "classes": {
+        "Alert": 0,
+        "Drowsy": 1
+    },
+    "num_train": 6383,
+    "num_val": 1099,
+    "num_test": 995,
+    "img_size": 224
+}
